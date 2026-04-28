@@ -1,0 +1,70 @@
+# ───────────────────────────────
+# Node.js (api-gateway + client)
+# ───────────────────────────────
+node_modules/
+package-lock.json
+
+# ───────────────────────────────
+# Environment variables
+# ───────────────────────────────
+.env
+.env.local
+.env.production
+
+# ───────────────────────────────
+# React build output
+# ───────────────────────────────
+client/dist/
+
+# ───────────────────────────────
+# Python / Django (ml-engine)
+# ───────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ───────────────────────────────
+# Django database
+# ───────────────────────────────
+ml-engine/db.sqlite3
+
+# ───────────────────────────────
+# Django media uploads
+# (keeps personal files off GitHub)
+# ───────────────────────────────
+ml-engine/media/
+
+# ───────────────────────────────
+# Uploaded files (api-gateway)
+# ───────────────────────────────
+api-gateway/uploads/
+
+# ───────────────────────────────
+# ONNX model (~90 MB)
+# Download/place manually — too large for GitHub
+# ───────────────────────────────
+ml-engine/scanner/ai/*.onnx
+
+# ───────────────────────────────
+# Django migrations (optional)
+# Keep 0001_initial.py, ignore future auto-generated ones
+# ───────────────────────────────
+# ml-engine/scanner/migrations/*.py  ← uncomment if needed
+
+# ───────────────────────────────
+# OS & editor junk
+# ───────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ───────────────────────────────
+# Logs
+# ───────────────────────────────
+*.log
+npm-debug.log*
